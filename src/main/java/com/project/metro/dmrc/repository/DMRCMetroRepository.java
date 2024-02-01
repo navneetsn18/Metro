@@ -7,5 +7,6 @@ import com.project.metro.dmrc.entity.Station;
 
 @Repository
 public interface DMRCMetroRepository extends JpaRepository<Station, Integer>{
-
+	
+//	public Station save(Station station);
 }
